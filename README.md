@@ -10,7 +10,10 @@ Captura del recuento
 ![RecuentoDemo_rest.png](Fotos/RecuentoDemo_rest.png)
 
 
+### EJERCICIO 2. CONSULTAS. Las capturas de la ejecución en pgadmin donde se vea la consulta y el resultado de la misma, además de cada consulta y de la vista. La captura de la lista agrupada de Odoo junto al resultado de C2. Nombra tres tablas con las que se relaciona account_move (míralo en la pestaña SQL de la tabla en pgAdmin) e indica qué columna enlaza una persona con su empresa.
 
 
+Consulta 1
 
+![Consulta1.png](Fotos/Consulta1.png)
 
