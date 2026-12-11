@@ -1,3 +1,9 @@
+
+| Ayudas                                                            | Causa                         | Menciones                                                       |
+|-------------------------------------------------------------------|-------------------------------|-----------------------------------------------------------------|
+| Para hacer las consultas me ayude de IA cuando estuve desesperado | Errores de sintaxis           | IA                                                              |
+| Para estructurar las consultas o corecciones.                     | No saber como empezar o segir | Pregunte Alan, Adrian y a mi madre (Diana) que me llamo inútil. |
+
 ### EJERCICIO 1. COPIA Y RESTAURACIÓN. captura del gestor con demo y demo_rest en la lista, y captura del recuento en las dos bases. Las copias no se suben al repositorio.
 
 Captura del gestor con demo y demo_rest en la lista:
@@ -29,6 +35,8 @@ Consulta 4
 
 ![Consulta4.png](Fotos/Consulta4.png)
 
+C2 como vista
+![ViewC2.png](Fotos/ViewC2.png)
 
 La captura de la lista agrupada de Odoo junto al resultado de C2
 
