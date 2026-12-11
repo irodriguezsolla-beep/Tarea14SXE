@@ -17,3 +17,23 @@ Consulta 1
 
 ![Consulta1.png](Fotos/Consulta1.png)
 
+Consulta 2
+
+![Consulta2.png](Fotos/Consulta2.png)
+
+Consulta 3
+
+![Consulta3.png](Fotos/Consulta3.png)
+
+Consulta 4
+
+
+
+
+
+
+
+
+
+
+
