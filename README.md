@@ -27,12 +27,25 @@ Consulta 3
 
 Consulta 4
 
+![Consulta4.png](Fotos/Consulta4.png)
 
 
+La captura de la lista agrupada de Odoo junto al resultado de C2
+
+![Consulta2.png](Fotos/Consulta2.png)
+![OdooC2.png](Fotos/OdooC2.png)
 
 
+Tres tablas con las que se relaciona account_move:
 
+res_partner
 
+res_company
+
+res_users
+
+Columna que enlaza persona y empresa:
+Es la columna parent_id, que está dentro de la misma tabla res_partner. Funciona así porque las empresas principales dejan ese campo vacío al ser ellas la ficha principal, mientras que las personas que trabajan en esa empresa tienen puesto ahí el id de su empresa para quedar vinculadas a ella.
 
 
 
