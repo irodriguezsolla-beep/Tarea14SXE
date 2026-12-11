@@ -1,0 +1,1 @@
+delete from visitas_comerciales where id = 48;
