@@ -1,5 +1,5 @@
 SELECT
-    p.name AS persona_contacto,
+    c.name AS clientes,
     e.name AS empresa,
     COALESCE(c.name->>'es_ES', c.name->>'en_US') AS pais_empresa
 FROM res_partner p
