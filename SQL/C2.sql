@@ -9,6 +9,7 @@ FROM account_move AS facturas
                    ON facturas.partner_id = c.id
 WHERE facturas.move_type = 'out_invoice'
   AND facturas.state = 'posted'
+  AND facturas.company_id = 1
 GROUP BY c.id, c.name
 HAVING COUNT(c.id) > 2
 ORDER BY total_con_iva DESC;
