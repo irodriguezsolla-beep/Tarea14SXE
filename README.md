@@ -102,7 +102,7 @@ Antes del cambio:
 
 ![DemostracónOdooEmpresa.png](Fotos/Demostrac%C3%B3nOdooEmpresa.png)
 
-Codigo Update:
+Codigo Update: el pinto que aparece en el codigo despues del@ es un punto q se me coló después de lanzar el código
 
 ![Update2.png](Fotos/Update2.png)
 
