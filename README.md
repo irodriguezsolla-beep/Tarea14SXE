@@ -94,8 +94,21 @@ UPDATE, usando replace, el dominio del correo de la empresa y de sus
 personas. Comprueba en Odoo, entrando en demo_rest, que el cambio se ve
 en las fichas.
 
+Seleción de la empresa:
+
 ![SeleciónEmpresa.png](Fotos/Seleci%C3%B3nEmpresa.png)
+
+Antes del cambio:
+
 ![DemostracónOdooEmpresa.png](Fotos/Demostrac%C3%B3nOdooEmpresa.png)
+
+Codigo Update:
+
+![Update2.png](Fotos/Update2.png)
+
+Después del cabio:
+
+![DespuesDelcambio.png](Fotos/DespuesDelcambio.png)
 
 Explica en el README, en dos o tres líneas, por qué PostgreSQL rechaza la inserción y por
 qué no conviene modificar facturas por SQL.
