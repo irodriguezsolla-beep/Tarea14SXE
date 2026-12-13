@@ -21,7 +21,7 @@ Captura del recuento
 
 Consulta 1
 
-![Consulta1.png](Fotos/Consulta1.png)
+![C1correción.png](Fotos/C1correci%C3%B3n.png)
 
 Consulta 2
 
