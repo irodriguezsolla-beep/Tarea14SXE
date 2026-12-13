@@ -73,7 +73,7 @@ como pedido conseguido con un UPDATE.
 Borra una de las visitas con un DELETE. Después intenta insertar una visita con
 un id de cliente que no exista y copia el error. 
 
-![Delete.png](Fotos/Delete.png)
+![DeleteCorregido.png](Fotos/DeleteCorregido.png)
 
 ![ErrorInsert.png](Fotos/ErrorInsert.png)
 
